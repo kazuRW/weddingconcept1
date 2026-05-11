@@ -1,0 +1,380 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Undangan Pernikahan — Afif & Rizka Setiawati</title>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Jost:wght@200;300;400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ══════════════════════════════════════
+       COVER — Halaman Pembuka
+  ══════════════════════════════════════ -->
+  <div id="cover" onclick="openInvitation()">
+
+    <svg class="cover-ornament" viewBox="0 0 260 180" fill="none" xmlns="http://www.w3.org/2000/svg">
+      <ellipse cx="130" cy="90" rx="110" ry="72" stroke="#b8975a" stroke-width="0.8" stroke-dasharray="4 3"/>
+      <ellipse cx="130" cy="90" rx="100" ry="64" stroke="#b8975a" stroke-width="0.4" opacity="0.5"/>
+      <g stroke="#b8975a" stroke-width="0.9" fill="none" opacity="0.8">
+        <path d="M30 30 Q40 20 50 30 Q40 40 30 30Z"/>
+        <path d="M40 20 Q45 8 55 15 Q50 27 40 20Z"/>
+        <path d="M20 40 Q8 45 15 55 Q27 50 20 40Z"/>
+        <circle cx="35" cy="32" r="2" fill="#b8975a"/>
+      </g>
+      <g stroke="#b8975a" stroke-width="0.9" fill="none" opacity="0.8" transform="scale(-1,1) translate(-260,0)">
+        <path d="M30 30 Q40 20 50 30 Q40 40 30 30Z"/>
+        <path d="M40 20 Q45 8 55 15 Q50 27 40 20Z"/>
+        <path d="M20 40 Q8 45 15 55 Q27 50 20 40Z"/>
+        <circle cx="35" cy="32" r="2" fill="#b8975a"/>
+      </g>
+      <g stroke="#b8975a" stroke-width="0.9" fill="none" opacity="0.8" transform="scale(1,-1) translate(0,-180)">
+        <path d="M30 30 Q40 20 50 30 Q40 40 30 30Z"/>
+        <path d="M40 20 Q45 8 55 15 Q50 27 40 20Z"/>
+        <path d="M20 40 Q8 45 15 55 Q27 50 20 40Z"/>
+        <circle cx="35" cy="32" r="2" fill="#b8975a"/>
+      </g>
+      <g stroke="#b8975a" stroke-width="0.9" fill="none" opacity="0.8" transform="scale(-1,-1) translate(-260,-180)">
+        <path d="M30 30 Q40 20 50 30 Q40 40 30 30Z"/>
+        <path d="M40 20 Q45 8 55 15 Q50 27 40 20Z"/>
+        <path d="M20 40 Q8 45 15 55 Q27 50 20 40Z"/>
+        <circle cx="35" cy="32" r="2" fill="#b8975a"/>
+      </g>
+      <circle cx="130" cy="90" r="28" stroke="#b8975a" stroke-width="0.7" opacity="0.6"/>
+      <circle cx="130" cy="90" r="22" stroke="#b8975a" stroke-width="0.4" opacity="0.4"/>
+      <circle cx="122" cy="90" r="10" stroke="#d4b483" stroke-width="1.5" fill="none"/>
+      <circle cx="138" cy="90" r="10" stroke="#d4b483" stroke-width="1.5" fill="none"/>
+    </svg>
+
+    <p class="cover-subtitle">Undangan Pernikahan</p>
+    <div class="cover-names">
+      <em>Afif</em>
+      <span class="cover-amp">&amp;</span>
+      <em>Rizka</em>
+    </div>
+    <div class="cover-open">
+      <div class="chevrons">
+        <div class="chevron"></div>
+        <div class="chevron"></div>
+      </div>
+      <span>Tap atau Swipe ke Atas</span>
+    </div>
+
+  </div><!-- /#cover -->
+
+
+  <!-- ══════════════════════════════════════
+       MAIN — Isi Undangan
+  ══════════════════════════════════════ -->
+  <div id="main">
+
+    <!-- HERO -->
+    <section class="hero" id="hero">
+      <div class="hero-bg"></div>
+      <div class="hero-frame reveal">
+        <p class="hero-pre">Dengan Rahmat Allah SWT</p>
+        <svg class="ornament" viewBox="0 0 300 40" xmlns="http://www.w3.org/2000/svg">
+          <line x1="0" y1="20" x2="110" y2="20" stroke="#b8975a" stroke-width="0.7" opacity="0.6"/>
+          <path d="M115 20 Q130 8 145 20 Q130 32 115 20Z" fill="none" stroke="#b8975a" stroke-width="1"/>
+          <circle cx="130" cy="20" r="2.5" fill="#b8975a"/>
+          <path d="M155 20 Q170 8 185 20 Q170 32 155 20Z" fill="none" stroke="#b8975a" stroke-width="1"/>
+          <line x1="190" y1="20" x2="300" y2="20" stroke="#b8975a" stroke-width="0.7" opacity="0.6"/>
+        </svg>
+        <h1 class="hero-names">
+          <em>Afif</em>
+          <span class="hero-amp">&amp;</span>
+          <em>Rizka Setiawati</em>
+        </h1>
+        <div class="hero-divider">
+          <hr>
+          <svg width="12" height="12" viewBox="0 0 12 12"><circle cx="6" cy="6" r="2.5" fill="#b8975a"/></svg>
+          <hr>
+        </div>
+        <p class="hero-date">Sabtu, 14 Juni 2025</p>
+      </div>
+      <div class="scroll-down">
+        <div class="scroll-line"></div>
+        <span>Scroll</span>
+      </div>
+    </section>
+
+    <audio id="bgm" loop>
+  <source src="assets/lagu.mp3" type="audio/mpeg">
+</audio>
+
+    <!-- AYAT AL-QURAN -->
+    <section class="reveal">
+      <div class="quote">
+        "Dan di antara tanda-tanda (kebesaran)-Nya ialah Dia menciptakan pasangan-pasangan untukmu dari jenismu sendiri,
+        agar kamu cenderung dan merasa tenteram kepadanya, dan Dia menjadikan di antaramu rasa kasih dan sayang."
+        <span class="quote-src">Q.S. Ar-Rum: 21</span>
+      </div>
+    </section>
+
+    <!-- MEMPELAI -->
+    <section class="reveal">
+      <p class="section-label">Mempelai</p>
+      <h2 class="section-title">Kami yang <em>berbahagia</em></h2>
+      <div class="couple-grid">
+        <div class="person">
+          <div class="person-initial">A</div>
+          <span class="person-name">Afif</span>
+          <span class="person-role">Mempelai Pria</span>
+          <p class="person-parents">
+            Putra dari<br>
+            Bpk. Hendra Santoso<br>
+            &amp; Ibu Siti Aminah
+          </p>
+        </div>
+        <div class="couple-amp">&amp;</div>
+        <div class="person">
+          <div class="person-initial">R</div>
+          <span class="person-name">Rizka Setiawati</span>
+          <span class="person-role">Mempelai Wanita</span>
+          <p class="person-parents">
+            Putri dari<br>
+            Bpk. Bambang Wijaya<br>
+            &amp; Ibu Dewi Lestari
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ACARA -->
+    <section class="reveal">
+      <p class="section-label">Rangkaian Acara</p>
+      <h2 class="section-title">Jadwal <em>Perayaan</em></h2>
+      <div class="events">
+        <div class="event-card">
+          <div class="event-bar"></div>
+          <div class="event-body">
+            <div class="event-name">Akad Nikah</div>
+            <div class="event-datetime">Sabtu, 14 Juni 2025 · 08.00 – 10.00 WIB</div>
+            <div class="event-loc">Masjid Al-Ikhlas<br>Jl. Pahlawan No. 12, Jakarta Selatan</div>
+          </div>
+        </div>
+        <div class="event-card">
+          <div class="event-bar" style="background: var(--brown-light)"></div>
+          <div class="event-body">
+            <div class="event-name">Resepsi Pernikahan</div>
+            <div class="event-datetime">Sabtu, 14 Juni 2025 · 11.00 – 14.00 WIB</div>
+            <div class="event-loc">Ballroom Hotel Grand Mulia<br>Jl. Sudirman Kav. 58, Jakarta Selatan</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- COUNTDOWN -->
+<section class="reveal">
+  <div class="countdown-container">
+    <p class="section-label">Hitung Mundur</p>
+    <div class="countdown-grid">
+      <div class="cd-box">
+        <div class="cd-num" id="cd-days">00</div>
+        <span class="cd-label">Hari</span>
+      </div>
+      <div class="cd-box">
+        <div class="cd-num" id="cd-hours">00</div>
+        <span class="cd-label">Jam</span>
+      </div>
+      <div class="cd-box">
+        <div class="cd-num" id="cd-mins">00</div>
+        <span class="cd-label">Menit</span>
+      </div>
+      <div class="cd-box">
+        <div class="cd-num" id="cd-secs">00</div>
+        <span class="cd-label">Detik</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+    <!-- LOKASI -->
+    <section class="reveal">
+      <p class="section-label">Lokasi</p>
+      <h2 class="section-title">Tempat <em>Resepsi</em></h2>
+      <p class="location-address">
+        Ballroom Hotel Grand Mulia<br>
+        Jl. Sudirman Kav. 58, Jakarta Selatan<br>
+        DKI Jakarta 12190
+      </p>
+      <div class="map-frame">
+        <iframe
+          src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3966.105834534!2d106.8217946!3d-6.2297386!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2e69f14d30a584b9%3A0x6cc0b7ae1c7d4af!2sJl.%20Jend.%20Sudirman%2C%20Jakarta!5e0!3m2!1sid!2sid!4v1700000000000!5m2!1sid!2sid"
+          allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade">
+        </iframe>
+        <a class="map-cta" href="https://maps.google.com/?q=Hotel+Grand+Mulia+Jakarta" target="_blank" rel="noopener">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7z"/>
+            <circle cx="12" cy="9" r="2.5"/>
+          </svg>
+          Buka di Google Maps
+        </a>
+      </div>
+    </section>
+
+    <!-- GALERI FOTO -->
+    <section class="reveal" id="gallery-section">
+      <p class="section-label">Galeri</p>
+      <h2 class="section-title">Album <em>Kenangan</em></h2>
+      <p class="gallery-intro">Setiap momen indah dalam perjalanan cinta kami.</p>
+
+      <!-- Grid Foto -->
+      <!-- Untuk mengganti foto: simpan file gambar di folder assets/
+           lalu ubah nama file di bawah sesuai nama foto Anda             -->
+      <div class="gallery-grid" id="gallery-grid">
+
+        <div class="gallery-item" onclick="openLightbox(0)">
+          <img src="assets/fotopengantin1.jpg" alt="Foto 1">
+          <div class="gallery-item-overlay">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+              <path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7"/>
+            </svg>
+          </div>
+        </div>
+
+        <div class="gallery-item" onclick="openLightbox(1)">
+          <img src="assets/fotopengantin2.jpeg" alt="Foto 2">
+          <div class="gallery-item-overlay">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+              <path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7"/>
+            </svg>
+          </div>
+        </div>
+
+        <div class="gallery-item" onclick="openLightbox(2)">
+          <img src="assets/fotopengantin3.jpeg" alt="Foto 3">
+          <div class="gallery-item-overlay">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+              <path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7"/>
+            </svg>
+          </div>
+        </div>
+
+        <div class="gallery-item" onclick="openLightbox(3)">
+          <img src="assets/fotopengantin4.jpg" alt="Foto 4">
+          <div class="gallery-item-overlay">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+              <path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7"/>
+            </svg>
+          </div>
+        </div>
+
+        <div class="gallery-item" onclick="openLightbox(4)">
+          <img src="assets/fotopengantin5.png" alt="Foto 5">
+          <div class="gallery-item-overlay">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+              <path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7"/>
+            </svg>
+          </div>
+        </div>
+
+        <div class="gallery-item" onclick="openLightbox(5)">
+          <img src="assets/fotopengantin6.jpeg" alt="Foto 6">
+          <div class="gallery-item-overlay">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+              <path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7"/>
+            </svg>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- LIGHTBOX OVERLAY -->
+    <div id="lightbox" class="lightbox" onclick="closeLightbox()">
+      <button class="lightbox-close" onclick="closeLightbox()">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/>
+        </svg>
+      </button>
+      <button class="lightbox-nav lightbox-prev" onclick="event.stopPropagation(); navigateLightbox(-1)">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <polyline points="15 18 9 12 15 6"/>
+        </svg>
+      </button>
+      <div class="lightbox-content" onclick="event.stopPropagation()">
+        <img id="lightbox-img" src="" alt="">
+        <div class="lightbox-counter" id="lightbox-counter"></div>
+      </div>
+      <button class="lightbox-nav lightbox-next" onclick="event.stopPropagation(); navigateLightbox(1)">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <polyline points="9 18 15 12 9 6"/>
+        </svg>
+      </button>
+    </div>
+
+    <!-- RSVP -->
+    <section class="reveal">
+      <p class="section-label">RSVP</p>
+      <h2 class="section-title">Konfirmasi <em>Kehadiran</em></h2>
+      <p class="rsvp-intro">
+        Merupakan kehormatan dan kebahagiaan bagi kami apabila Bapak/Ibu/Saudara/i
+        berkenan hadir pada acara pernikahan kami.
+      </p>
+
+      <div id="rsvp-form-wrap">
+        <form class="rsvp-form" onsubmit="submitRSVP(event)">
+          <div class="form-group">
+            <label>Nama Lengkap</label>
+            <input type="text" placeholder="Masukkan nama Anda" required>
+          </div>
+          <div class="form-group">
+            <label>Konfirmasi Kehadiran</label>
+            <select required>
+              <option value="" disabled selected>Pilih status kehadiran</option>
+              <option>Hadir</option>
+              <option>Tidak dapat hadir</option>
+              <option>Masih dalam pertimbangan</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label>Jumlah Tamu</label>
+            <select>
+              <option>1 orang</option>
+              <option>2 orang</option>
+              <option>3 orang</option>
+              <option>4 orang</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label>Ucapan &amp; Doa</label>
+            <textarea placeholder="Tuliskan ucapan dan doa terbaik Anda…"></textarea>
+          </div>
+          <button type="submit" class="btn">Kirim RSVP</button>
+        </form>
+      </div>
+
+      <div class="rsvp-success" id="rsvp-success">
+        <div class="big">Terima Kasih</div>
+        <p>RSVP Anda telah kami terima. Kami sangat menantikan kehadiran Anda!</p>
+      </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+      <div class="footer-names">Afif &amp; Rizka Setiawati</div>
+      <p class="footer-note">14 Juni 2025 · Jakarta</p>
+      <svg viewBox="0 0 200 30" width="200" class="footer-divider">
+        <line x1="0" y1="15" x2="75" y2="15" stroke="#b8975a" stroke-width="0.7"/>
+        <circle cx="100" cy="15" r="4" fill="none" stroke="#b8975a" stroke-width="1"/>
+        <circle cx="100" cy="15" r="1.5" fill="#b8975a"/>
+        <line x1="125" y1="15" x2="200" y2="15" stroke="#b8975a" stroke-width="0.7"/>
+      </svg>
+      <p class="footer-bottom">Dibuat dengan ❤ untuk momen terindah dalam hidup kami</p>
+    </footer>
+
+  </div>
+  <div id="music-container">
+  <div id="music-control" class="music-rotate" onclick="toggleMusic()">
+    <svg id="music-icon" viewBox="0 0 24 24" fill="#0a192f" width="24" height="24">
+  <path d="M12 3v10.55c-.59-.34-1.27-.55-2-.55-2.21 0-4 1.79-4 4s1.79 4 4 4 4-1.79 4-4V7h4V3h-6z"/>
+</svg>
+  </div>
+  <input type="range" id="volume-slider" min="0" max="1" step="0.1" value="0.5">
+</div>
+
+  <script src="script.js"></script>
+</body>
+</html>
